@@ -1,0 +1,21 @@
+# Real infrastructure for the integration suites: `bun run infra:up`, then `bun test`.
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment: { POSTGRES_USER: relay, POSTGRES_PASSWORD: relay, POSTGRES_DB: relay }
+    ports: ["55433:5432"]
+    healthcheck: { test: ["CMD", "pg_isready", "-U", "relay"], interval: 2s, retries: 20 }
+  redis:
+    image: redis:7-alpine
+    ports: ["56379:6379"]
+    healthcheck: { test: ["CMD", "redis-cli", "ping"], interval: 2s, retries: 20 }
+  localstack:
+    image: localstack/localstack:4
+    environment: { SERVICES: sqs }
+    ports: ["54566:4566"]
+    healthcheck:
+      {
+        test: ["CMD", "curl", "-sf", "localhost:4566/_localstack/health"],
+        interval: 3s,
+        retries: 30,
+      }
