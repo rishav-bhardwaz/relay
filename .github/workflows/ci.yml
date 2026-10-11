@@ -1,0 +1,33 @@
+name: ci
+on:
+  push: { branches: [main] }
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env: { POSTGRES_USER: relay, POSTGRES_PASSWORD: relay, POSTGRES_DB: relay }
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U relay" --health-interval 2s --health-retries 20
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+      localstack:
+        image: localstack/localstack:4
+        env: { SERVICES: sqs }
+        ports: ["4566:4566"]
+    env:
+      RELAY_TEST_PG_URL: postgres://relay:relay@localhost:5432/relay
+      RELAY_TEST_REDIS_URL: redis://localhost:6379
+      RELAY_TEST_SQS_ENDPOINT: http://localhost:4566
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: bun run lint
+      - run: bun run typecheck
+      - run: bun test
+      - run: bun run build
