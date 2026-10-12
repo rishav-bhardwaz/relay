@@ -155,7 +155,7 @@ export class RelayWorker {
       await this.#store.fail(this.id, envelope.id, error, null);
       this.#observer.deadLettered?.(envelope, message.attempt, error);
     } else {
-      await this.#store.fail(this.id, envelope.id, error, new Date(this.#now() + delay));
+      await this.#store.fail(this.id, envelope.id, error, delay);
       this.#observer.retryScheduled?.(envelope, message.attempt, error, delay);
     }
   }

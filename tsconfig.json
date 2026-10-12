@@ -1,5 +1,15 @@
 {
   "extends": "./tsconfig.base.json",
-  "compilerOptions": { "noEmit": true, "allowImportingTsExtensions": true },
-  "include": ["packages/*/src", "packages/*/test", "test"]
+  "compilerOptions": {
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "customConditions": [
+      "bun"
+    ]
+  },
+  "include": [
+    "packages/*/src",
+    "packages/*/test",
+    "test"
+  ]
 }

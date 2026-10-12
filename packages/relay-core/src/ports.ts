@@ -55,8 +55,12 @@ export interface OutboxStore {
   claim(workerId: string, limit: number, leaseMs: number): Promise<ClaimedMessage[]>;
   /** Mark delivered. Only rows this worker still holds are touched. */
   complete(workerId: string, ids: readonly string[]): Promise<void>;
-  /** Release with an error: retry at `retryAt`, or dead-letter when null. */
-  fail(workerId: string, id: string, error: string, retryAt: Date | null): Promise<void>;
+  /**
+   * Release with an error: retry after `retryInMs`, or dead-letter when null.
+   * A delay rather than a timestamp, so the store applies it on its own clock
+   * - the same clock its leases use.
+   */
+  fail(workerId: string, id: string, error: string, retryInMs: number | null): Promise<void>;
   stats(): Promise<OutboxStats>;
   deadLetters(filter?: DeadLetterFilter): Promise<DeadLetter[]>;
   /** Put dead letters back in line with a fresh attempt budget. Returns how many. */

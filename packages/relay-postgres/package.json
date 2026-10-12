@@ -1,0 +1,43 @@
+{
+  "name": "@rishav-bhardwaz/relay-postgres",
+  "version": "0.1.0",
+  "description": "Postgres outbox and inbox for relay: SKIP LOCKED claims, leases, LISTEN/NOTIFY wake-ups.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rishav-bhardwaz/relay.git",
+    "directory": "packages/relay-postgres"
+  },
+  "exports": {
+    ".": {
+      "bun": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@rishav-bhardwaz/relay-core": "workspace:*"
+  },
+  "peerDependencies": {
+    "pg": ">=8.11"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.23.1",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "peerDependenciesMeta": {
+    "pg": {
+      "optional": true
+    }
+  }
+}

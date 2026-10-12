@@ -150,15 +150,15 @@ export class MemoryOutboxStore implements OutboxStore {
     }
   }
 
-  async fail(workerId: string, id: string, error: string, retryAt: Date | null): Promise<void> {
+  async fail(workerId: string, id: string, error: string, retryInMs: number | null): Promise<void> {
     const row = this.rows.find((r) => r.envelope.id === id);
     if (!row || row.lockedBy !== workerId || row.status !== "pending") return;
     row.lastError = error;
     row.lockedBy = null;
     row.lockedUntil = 0;
     row.updatedAt = this.now();
-    if (retryAt === null) row.status = "dead";
-    else row.availableAt = retryAt.getTime();
+    if (retryInMs === null) row.status = "dead";
+    else row.availableAt = this.now() + retryInMs;
   }
 
   async stats(): Promise<OutboxStats> {
