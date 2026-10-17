@@ -3,13 +3,7 @@
   "compilerOptions": {
     "noEmit": true,
     "allowImportingTsExtensions": true,
-    "customConditions": [
-      "bun"
-    ]
+    "customConditions": ["bun"]
   },
-  "include": [
-    "packages/*/src",
-    "packages/*/test",
-    "test"
-  ]
+  "include": ["packages/*/src", "packages/*/test", "test"]
 }
