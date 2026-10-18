@@ -1,0 +1,37 @@
+{
+  "name": "@rishav-bhardwaz/relay-sqs",
+  "version": "0.1.0",
+  "description": "Amazon SQS for relay: a batching transport, a FIFO-aware consumer and a Lambda handler.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rishav-bhardwaz/relay.git",
+    "directory": "packages/relay-sqs"
+  },
+  "exports": {
+    ".": {
+      "bun": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@rishav-bhardwaz/relay-core": "workspace:*"
+  },
+  "peerDependencies": {
+    "@aws-sdk/client-sqs": "^3.600.0"
+  },
+  "devDependencies": {
+    "@aws-sdk/client-sqs": "^3.1189.0",
+    "zod": "^4.6.7"
+  }
+}
