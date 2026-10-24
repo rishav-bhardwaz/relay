@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.0
+
+- `@rishav-bhardwaz/relay-sqs`: `SqsTransport` (batches of ten; on FIFO queues the
+  ordering key is the message group and the envelope id the deduplication id),
+  `SqsConsumer` (long polling, visibility heartbeat, exponential back-off,
+  dead-letter queue, FIFO group ordering) and `sqsLambdaHandler` (partial batch
+  failures; a failure fails the rest of its FIFO group).
+- `RelayWorker` store contract: `fail()` takes a retry delay, applied on the
+  store's clock.
+
 ## 0.1.0
 
 - `@rishav-bhardwaz/relay-core`: `defineEvent` and `EventRegistry` (zod payloads,
