@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0
+
+- `@rishav-bhardwaz/relay-bullmq`: `BullMqTransport` (envelope id as job id,
+  jittered exponential back-off by default) and `createBullMqConsumer` /
+  `relayProcessor` (permanent failures become `UnrecoverableError`). Delivery
+  through BullMQ is unordered; use SQS FIFO for per-key order.
+
 ## 0.2.0
 
 - `@rishav-bhardwaz/relay-sqs`: `SqsTransport` (batches of ten; on FIFO queues the
