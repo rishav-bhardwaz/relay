@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.0
+
+- `@rishav-bhardwaz/relay-nestjs`: global `RelayModule` (`forRoot`,
+  `forRootAsync`) providing `Outbox`, an optional managed `RelayWorker` and
+  `Consumer`, `@OnRelayEvent` handler discovery, inbound sources started after
+  handlers and stopped before the worker, and `RelayHealth`. Works with NestJS
+  10, 11 and 12.
+
 ## 0.3.0
 
 - `@rishav-bhardwaz/relay-bullmq`: `BullMqTransport` (envelope id as job id,

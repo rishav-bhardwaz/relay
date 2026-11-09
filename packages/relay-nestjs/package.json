@@ -1,6 +1,6 @@
 {
   "name": "@rishav-bhardwaz/relay-nestjs",
-  "version": "0.1.0",
+  "version": "0.4.0",
   "description": "NestJS module for relay: injectable Outbox, @OnRelayEvent handlers, managed worker lifecycle, health.",
   "license": "MIT",
   "type": "module",
