@@ -13,7 +13,7 @@
     },
     "packages/relay-bullmq": {
       "name": "@rishav-bhardwaz/relay-bullmq",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "dependencies": {
         "@rishav-bhardwaz/relay-core": "workspace:*",
       },
@@ -28,7 +28,7 @@
     },
     "packages/relay-core": {
       "name": "@rishav-bhardwaz/relay-core",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "devDependencies": {
         "zod": "^4.6.7",
       },
@@ -38,7 +38,7 @@
     },
     "packages/relay-nestjs": {
       "name": "@rishav-bhardwaz/relay-nestjs",
-      "version": "0.1.0",
+      "version": "0.4.0",
       "dependencies": {
         "@rishav-bhardwaz/relay-core": "workspace:*",
       },
@@ -59,7 +59,7 @@
     },
     "packages/relay-postgres": {
       "name": "@rishav-bhardwaz/relay-postgres",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "dependencies": {
         "@rishav-bhardwaz/relay-core": "workspace:*",
       },
@@ -77,7 +77,7 @@
     },
     "packages/relay-sqs": {
       "name": "@rishav-bhardwaz/relay-sqs",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "dependencies": {
         "@rishav-bhardwaz/relay-core": "workspace:*",
       },
@@ -87,6 +87,16 @@
       },
       "peerDependencies": {
         "@aws-sdk/client-sqs": "^3.600.0",
+      },
+    },
+    "packages/relay-webhook": {
+      "name": "@rishav-bhardwaz/relay-webhook",
+      "version": "0.1.0",
+      "dependencies": {
+        "@rishav-bhardwaz/relay-core": "workspace:*",
+      },
+      "devDependencies": {
+        "zod": "^4.6.7",
       },
     },
   },
@@ -182,6 +192,8 @@
     "@rishav-bhardwaz/relay-postgres": ["@rishav-bhardwaz/relay-postgres@workspace:packages/relay-postgres"],
 
     "@rishav-bhardwaz/relay-sqs": ["@rishav-bhardwaz/relay-sqs@workspace:packages/relay-sqs"],
+
+    "@rishav-bhardwaz/relay-webhook": ["@rishav-bhardwaz/relay-webhook@workspace:packages/relay-webhook"],
 
     "@smithy/core": ["@smithy/core@3.42.1", "", { "dependencies": { "@smithy/types": "^4.21.0", "tslib": "^2.6.2" } }, "sha512-j+w0qglaXu1XIrNyhKS/rPr4nMghZ0/xmiVMJnNiWMvAV8JYSLaht8xGMUPMM6FMjfb952H8kuGBvfhwm/t4FQ=="],
 
