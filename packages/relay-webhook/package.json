@@ -1,6 +1,6 @@
 {
   "name": "@rishav-bhardwaz/relay-webhook",
-  "version": "0.1.0",
+  "version": "0.5.0",
   "description": "Signed webhooks for relay: Standard Webhooks signing and verification, per-endpoint circuit breakers.",
   "license": "MIT",
   "type": "module",

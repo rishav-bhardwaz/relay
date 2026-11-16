@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.0
+
+- `@rishav-bhardwaz/relay-webhook`: Standard Webhooks signing and verification
+  (secret rotation, replay window, timing-safe compare), `WebhookTransport`
+  (2xx delivered; 5xx, timeouts, 408/409/425/429 retried; other 4xx and
+  redirects permanent), per-origin circuit breakers, and `receiveWebhook` for
+  exactly-once processing on the receiving side.
+
 ## 0.4.0
 
 - `@rishav-bhardwaz/relay-nestjs`: global `RelayModule` (`forRoot`,

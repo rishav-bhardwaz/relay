@@ -1,6 +1,6 @@
 {
   "name": "@rishav-bhardwaz/relay-sqs",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Amazon SQS for relay: a batching transport, a FIFO-aware consumer and a Lambda handler.",
   "license": "MIT",
   "type": "module",
