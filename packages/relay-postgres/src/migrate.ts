@@ -14,7 +14,11 @@ export interface MigrateResult {
 export async function migrate(transaction: Transactor, schema = "relay"): Promise<MigrateResult> {
   const s = quoteSchema(schema);
   return transaction(async (tx) => {
-    await tx.query("SELECT pg_advisory_xact_lock(hashtext($1))", [`relay:migrate:${schema}`]);
+    // Select a constant, not the lock function's void result: Prisma's raw
+    // query API cannot deserialise a void column.
+    await tx.query("SELECT 1 AS locked FROM pg_advisory_xact_lock(hashtext($1))", [
+      `relay:migrate:${schema}`,
+    ]);
     await tx.query(`CREATE SCHEMA IF NOT EXISTS ${s}`);
     await tx.query(
       `CREATE TABLE IF NOT EXISTS ${s}.migrations (
