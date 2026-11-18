@@ -1,0 +1,45 @@
+{
+  "name": "@rishav-bhardwaz/relay-prisma",
+  "version": "0.1.0",
+  "description": "Prisma for relay: run the outbox and inbox inside Prisma transactions (Prisma 6 and 7).",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rishav-bhardwaz/relay.git",
+    "directory": "packages/relay-prisma"
+  },
+  "exports": {
+    ".": {
+      "bun": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@rishav-bhardwaz/relay-core": "workspace:*"
+  },
+  "peerDependencies": {
+    "@prisma/client": ">=6.0.0"
+  },
+  "devDependencies": {
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "7.10.1",
+    "@rishav-bhardwaz/relay-postgres": "workspace:*",
+    "@types/pg": "^8.23.1",
+    "pg": "^8.23.1",
+    "prisma": "7.10.1",
+    "zod": "^4.6.7"
+  },
+  "scripts": {
+    "generate": "prisma generate --schema test/prisma/schema.prisma"
+  }
+}
