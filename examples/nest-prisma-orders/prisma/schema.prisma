@@ -1,0 +1,24 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Order {
+  id          String   @id
+  status      String   @default("PENDING")
+  amountPaise Int      @map("amount_paise")
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  @@map("orders")
+}
+
+model Receipt {
+  orderId String   @id @map("order_id")
+  sentAt  DateTime @default(now()) @map("sent_at")
+
+  @@map("receipts")
+}

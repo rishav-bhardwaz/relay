@@ -1,0 +1,26 @@
+{
+  "name": "@relay-examples/nest-prisma-orders",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "prisma generate",
+    "start": "bun src/main.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-sqs": "^3.1189.0",
+    "@nestjs/common": "^12.6.3",
+    "@nestjs/core": "^12.6.3",
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "7.10.1",
+    "@rishav-bhardwaz/relay-core": "workspace:*",
+    "@rishav-bhardwaz/relay-nestjs": "workspace:*",
+    "@rishav-bhardwaz/relay-postgres": "workspace:*",
+    "@rishav-bhardwaz/relay-prisma": "workspace:*",
+    "@rishav-bhardwaz/relay-sqs": "workspace:*",
+    "pg": "^8.23.1",
+    "prisma": "7.10.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "zod": "^4.6.7"
+  }
+}
