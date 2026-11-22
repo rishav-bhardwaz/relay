@@ -27,7 +27,14 @@ jobs:
       - uses: actions/checkout@v4
       - uses: oven-sh/setup-bun@v2
       - run: bun install --frozen-lockfile
+      - run: bun run generate
       - run: bun run lint
       - run: bun run typecheck
+      - run: bunx tsc -p examples/nest-prisma-orders
       - run: bun run test
       - run: bun run build
+      - name: example app, end to end
+        run: bun examples/nest-prisma-orders/src/main.ts
+        env:
+          DATABASE_URL: postgres://relay:relay@localhost:5432/relay
+          SQS_ENDPOINT: http://localhost:4566
