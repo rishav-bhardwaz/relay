@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.6.0
+
+- `@rishav-bhardwaz/relay-prisma`: `prismaSql`, `prismaTransaction` and
+  `prismaClientOf` (handlers write through the typed transaction client).
+  Structural types: Prisma 6 and 7, any generated output path.
+- `relay-postgres`: the migration lock no longer returns a `void` column, which
+  Prisma's raw query API cannot read.
+- `examples/nest-prisma-orders`: NestJS + Prisma 7 + SQS FIFO, run end to end
+  in CI.
+
 ## 0.5.0
 
 - `@rishav-bhardwaz/relay-webhook`: Standard Webhooks signing and verification

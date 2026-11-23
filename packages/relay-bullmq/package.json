@@ -1,6 +1,6 @@
 {
   "name": "@rishav-bhardwaz/relay-bullmq",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "BullMQ for relay: a transport that enqueues with the envelope id as job id, and a worker factory.",
   "license": "MIT",
   "type": "module",
