@@ -33,7 +33,7 @@
     },
     "packages/relay-bullmq": {
       "name": "@rishav-bhardwaz/relay-bullmq",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "dependencies": {
         "@rishav-bhardwaz/relay-core": "workspace:*",
       },
@@ -46,9 +46,25 @@
         "bullmq": ">=5.0.0",
       },
     },
+    "packages/relay-cli": {
+      "name": "@rishav-bhardwaz/relay-cli",
+      "version": "0.1.0",
+      "bin": {
+        "relay": "./dist/cli.js",
+      },
+      "dependencies": {
+        "@rishav-bhardwaz/relay-core": "workspace:*",
+        "@rishav-bhardwaz/relay-postgres": "workspace:*",
+        "pg": "^8.23.1",
+      },
+      "devDependencies": {
+        "@types/pg": "^8.23.1",
+        "zod": "^4.6.7",
+      },
+    },
     "packages/relay-core": {
       "name": "@rishav-bhardwaz/relay-core",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "devDependencies": {
         "zod": "^4.6.7",
       },
@@ -58,7 +74,7 @@
     },
     "packages/relay-nestjs": {
       "name": "@rishav-bhardwaz/relay-nestjs",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "dependencies": {
         "@rishav-bhardwaz/relay-core": "workspace:*",
       },
@@ -79,7 +95,7 @@
     },
     "packages/relay-postgres": {
       "name": "@rishav-bhardwaz/relay-postgres",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "dependencies": {
         "@rishav-bhardwaz/relay-core": "workspace:*",
       },
@@ -97,7 +113,7 @@
     },
     "packages/relay-prisma": {
       "name": "@rishav-bhardwaz/relay-prisma",
-      "version": "0.1.0",
+      "version": "0.6.0",
       "dependencies": {
         "@rishav-bhardwaz/relay-core": "workspace:*",
       },
@@ -116,7 +132,7 @@
     },
     "packages/relay-sqs": {
       "name": "@rishav-bhardwaz/relay-sqs",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "dependencies": {
         "@rishav-bhardwaz/relay-core": "workspace:*",
       },
@@ -130,7 +146,7 @@
     },
     "packages/relay-webhook": {
       "name": "@rishav-bhardwaz/relay-webhook",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "dependencies": {
         "@rishav-bhardwaz/relay-core": "workspace:*",
       },
@@ -275,6 +291,8 @@
     "@relay-examples/nest-prisma-orders": ["@relay-examples/nest-prisma-orders@workspace:examples/nest-prisma-orders"],
 
     "@rishav-bhardwaz/relay-bullmq": ["@rishav-bhardwaz/relay-bullmq@workspace:packages/relay-bullmq"],
+
+    "@rishav-bhardwaz/relay-cli": ["@rishav-bhardwaz/relay-cli@workspace:packages/relay-cli"],
 
     "@rishav-bhardwaz/relay-core": ["@rishav-bhardwaz/relay-core@workspace:packages/relay-core"],
 
