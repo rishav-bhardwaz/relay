@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.7.0
+
+- `@rishav-bhardwaz/relay-cli`: `relay migrate`, `relay sql` (migration SQL for
+  Prisma Migrate and other tools), `relay stats` (exits 1 while dead letters
+  exist, for cron alerts), `relay dead list`, `relay dead replay` (`--type`,
+  `--id`, `--limit`, `--dry-run`) and `relay purge --delivered 7d --inbox 14d`.
+
 ## 0.6.0
 
 - `@rishav-bhardwaz/relay-prisma`: `prismaSql`, `prismaTransaction` and
