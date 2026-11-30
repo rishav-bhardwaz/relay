@@ -1,0 +1,41 @@
+{
+  "name": "@rishav-bhardwaz/relay-otel",
+  "version": "0.1.0",
+  "description": "OpenTelemetry for relay: trace context across the outbox, consumer spans, delivery and lag metrics.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rishav-bhardwaz/relay.git",
+    "directory": "packages/relay-otel"
+  },
+  "exports": {
+    ".": {
+      "bun": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@rishav-bhardwaz/relay-core": "workspace:*"
+  },
+  "peerDependencies": {
+    "@opentelemetry/api": "^1.9.0"
+  },
+  "devDependencies": {
+    "@opentelemetry/api": "^1.10.0",
+    "@opentelemetry/context-async-hooks": "^3.1.2",
+    "@opentelemetry/core": "^3.1.2",
+    "@opentelemetry/sdk-metrics": "^3.1.2",
+    "@opentelemetry/sdk-trace-base": "^2.12.0",
+    "zod": "^4.6.7"
+  }
+}
