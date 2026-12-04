@@ -1,6 +1,6 @@
 {
   "name": "@rishav-bhardwaz/relay-core",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Transactional outbox and idempotent inbox: events, envelopes, the relay worker and consumers.",
   "license": "MIT",
   "type": "module",

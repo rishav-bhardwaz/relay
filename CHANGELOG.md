@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.8.0
+
+- `@rishav-bhardwaz/relay-otel`: `otelHeaders` (W3C trace context into every
+  envelope), `otelMiddleware` (a CONSUMER span per message, parented to the
+  publisher's trace), `otelObserver` (published / delivered / retried / dead /
+  consumed counters, delivery-age and handler-duration histograms) and
+  `observeOutbox` (lag, pending, in-flight and dead gauges).
+
 ## 0.7.0
 
 - `@rishav-bhardwaz/relay-cli`: `relay migrate`, `relay sql` (migration SQL for
