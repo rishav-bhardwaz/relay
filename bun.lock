@@ -5,10 +5,18 @@
     "": {
       "name": "relay-monorepo",
       "devDependencies": {
+        "@aws-sdk/client-sqs": "^3.1189.0",
         "@biomejs/biome": "^2.6.11",
+        "@rishav-bhardwaz/relay-core": "workspace:*",
+        "@rishav-bhardwaz/relay-postgres": "workspace:*",
+        "@rishav-bhardwaz/relay-sqs": "workspace:*",
+        "@rishav-bhardwaz/relay-webhook": "workspace:*",
         "@types/bun": "^1.4.5",
         "@types/node": "^26.6.12",
+        "@types/pg": "^8.23.1",
+        "pg": "^8.23.1",
         "typescript": "^7.0.2",
+        "zod": "^4.6.7",
       },
     },
     "examples/nest-prisma-orders": {
@@ -33,7 +41,7 @@
     },
     "packages/relay-bullmq": {
       "name": "@rishav-bhardwaz/relay-bullmq",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "dependencies": {
         "@rishav-bhardwaz/relay-core": "workspace:*",
       },
@@ -48,7 +56,7 @@
     },
     "packages/relay-cli": {
       "name": "@rishav-bhardwaz/relay-cli",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "bin": {
         "relay": "./dist/cli.js",
       },
@@ -64,8 +72,9 @@
     },
     "packages/relay-core": {
       "name": "@rishav-bhardwaz/relay-core",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "devDependencies": {
+        "fast-check": "^4.11.0",
         "zod": "^4.6.7",
       },
       "peerDependencies": {
@@ -74,7 +83,7 @@
     },
     "packages/relay-nestjs": {
       "name": "@rishav-bhardwaz/relay-nestjs",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "dependencies": {
         "@rishav-bhardwaz/relay-core": "workspace:*",
       },
@@ -95,7 +104,7 @@
     },
     "packages/relay-otel": {
       "name": "@rishav-bhardwaz/relay-otel",
-      "version": "0.1.0",
+      "version": "0.8.0",
       "dependencies": {
         "@rishav-bhardwaz/relay-core": "workspace:*",
       },
@@ -113,7 +122,7 @@
     },
     "packages/relay-postgres": {
       "name": "@rishav-bhardwaz/relay-postgres",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "dependencies": {
         "@rishav-bhardwaz/relay-core": "workspace:*",
       },
@@ -131,7 +140,7 @@
     },
     "packages/relay-prisma": {
       "name": "@rishav-bhardwaz/relay-prisma",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "dependencies": {
         "@rishav-bhardwaz/relay-core": "workspace:*",
       },
@@ -150,7 +159,7 @@
     },
     "packages/relay-sqs": {
       "name": "@rishav-bhardwaz/relay-sqs",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "dependencies": {
         "@rishav-bhardwaz/relay-core": "workspace:*",
       },
@@ -164,7 +173,7 @@
     },
     "packages/relay-webhook": {
       "name": "@rishav-bhardwaz/relay-webhook",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "dependencies": {
         "@rishav-bhardwaz/relay-core": "workspace:*",
       },
@@ -570,7 +579,7 @@
 
     "exsolve": ["exsolve@1.3.1", "", {}, "sha512-txD0+e6e5uj8ZIKtTgH4wl1ZuNgENMTx/LYtdUDZHUj0juUDGBJHG4NGL3hwoNNj362VGP6gI5KjkVniSqkm5g=="],
 
-    "fast-check": ["fast-check@3.23.2", "", { "dependencies": { "pure-rand": "^6.1.0" } }, "sha512-h5+1OzzfCC3Ef7VbtKdcv7zsstUQwUDlYpUTvjeUsJAssPgLn7QzbboPtL5ro04Mq0rPOsMzl7q5hIbRs2wD1A=="],
+    "fast-check": ["fast-check@4.11.0", "", { "dependencies": { "pure-rand": "^8.0.0" } }, "sha512-V4Uc238rhQOdQlc+Gz7JG6SGBtrWnWL8d/6RyiBeCMcNKMhF6DZ0KkAVHJSyNV5r4lA0PmIpZ6iRpTVoz4qjoA=="],
 
     "fast-decode-uri-component": ["fast-decode-uri-component@1.0.1", "", {}, "sha512-WKgKWg5eUxvRZGwW8FvfbaH7AXSh2cL+3j5fMGzUMCxWBJ3dV3a7Wz8y2f/uQ0e3B6WmodD3oS54jTQ9HVTIIg=="],
 
@@ -736,7 +745,7 @@
 
     "proxy-addr": ["proxy-addr@2.0.8", "", { "dependencies": { "forwarded": "0.2.0", "ipaddr.js": "1.9.1" } }, "sha512-5nnx0yGyVUcY6t9RnWcARWtwT9F1D8O9rt08htPvnd49W1IgZtmLkhu9WfMzQj1cFxjHIO6connUNVW5k7AVyQ=="],
 
-    "pure-rand": ["pure-rand@6.1.0", "", {}, "sha512-bVWawvoZoBYpp6yIoQtQXHZjmz35RSVHnUOTefl8Vcjr8snTPY1wnpSPMWekcFwbxI6gtmT7rSYPFvz71ldiOA=="],
+    "pure-rand": ["pure-rand@8.4.2", "", {}, "sha512-vvuOGgcuPJAirlHvuQw1TrOiw7ptaIXXmIbNuiNOY6lNGJJH49PQ1Kj4nd783nPdQhQdicgOjVI2yI/9BD6/Ng=="],
 
     "qs": ["qs@6.17.2", "", { "dependencies": { "es-define-property": "^1.0.1", "side-channel": "^1.1.1" } }, "sha512-bvpC1/FAyCs9N4zOou5SfKHfyzEnDadNuspMmBKFU7enxU6Mx2DMtDhXavBs2G3SC1SpyDhJkOk5InIIMMEksw=="],
 
@@ -860,6 +869,8 @@
 
     "@visx/vendor/d3-array": ["d3-array@3.2.1", "", { "dependencies": { "internmap": "1 - 2" } }, "sha512-gUY/qeHq/yNqqoCKNq4vtpFLdoCdvyNpWoC/KNjhGbhDuQpAM9sIQQKkXSNpXa9h5KySs/gzm7R88WkUutgwWQ=="],
 
+    "effect/fast-check": ["fast-check@3.23.2", "", { "dependencies": { "pure-rand": "^6.1.0" } }, "sha512-h5+1OzzfCC3Ef7VbtKdcv7zsstUQwUDlYpUTvjeUsJAssPgLn7QzbboPtL5ro04Mq0rPOsMzl7q5hIbRs2wD1A=="],
+
     "multer/type-is": ["type-is@1.6.18", "", { "dependencies": { "media-typer": "0.3.0", "mime-types": "~2.1.24" } }, "sha512-TkRKr9sUTxEH8MdfuCSP7VizJyzRNMjj2J2do2Jr3Kym598JVdEksuzPQCnlFPW4ky9Q+iA+ma9BGm06XQBy8g=="],
 
     "pg-types/postgres-array": ["postgres-array@2.0.0", "", {}, "sha512-VpZrUqU5A69eQyW2c5CA1jtLecCsN2U/bD6VilrFDWq5+5UIEVO7nazS3TEcHf1zuPYO/sqGvUvW62g86RXZuA=="],
@@ -867,6 +878,8 @@
     "pkg-types/confbox": ["confbox@0.3.2", "", {}, "sha512-ZUAKhKlkCOrIGKc8cj7zek9s9z1mveHif/25nUshI2BzCRzF7KH7KHa+Lnh2ubq+e1tIlaFuP763mzW4qVoehg=="],
 
     "proper-lockfile/signal-exit": ["signal-exit@3.0.7", "", {}, "sha512-wnD2ZE+l+SPC/uoS0vXeE9L1+0wuaMqKlfz9AMUo38JsyLSBWSFcHR1Rri62LZc12vLr1gb3jl7iwQhgwpAbGQ=="],
+
+    "effect/fast-check/pure-rand": ["pure-rand@6.1.0", "", {}, "sha512-bVWawvoZoBYpp6yIoQtQXHZjmz35RSVHnUOTefl8Vcjr8snTPY1wnpSPMWekcFwbxI6gtmT7rSYPFvz71ldiOA=="],
 
     "multer/type-is/media-typer": ["media-typer@0.3.0", "", {}, "sha512-dq+qelQ9akHpcOl/gUVRTxVIOkAJ1wR3QAvb4RsVjS8oVoFjDGTc679wJYmUmknUF5HwMLOgb5O+a3KxfWapPQ=="],
 
