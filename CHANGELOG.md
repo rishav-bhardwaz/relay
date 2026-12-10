@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.9.0
+
+- Chaos suite on Postgres: four workers, three consumers, failing sends, lease
+  stalls, lost acks, crashing handlers, concurrent duplicates, a killed worker
+  and rolled-back transactions - exactly-once effects and per-key order hold.
+- Property tests (fast-check) for ids, envelopes, retry bounds and the worker's
+  delivery, dead-letter and ordering contract.
+- End-to-end test: Postgres outbox → SQS FIFO and webhook → Postgres inboxes.
+- Docs: README, architecture, adoption guide, decision records.
+
 ## 0.8.0
 
 - `@rishav-bhardwaz/relay-otel`: `otelHeaders` (W3C trace context into every
