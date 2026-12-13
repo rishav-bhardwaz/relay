@@ -38,3 +38,18 @@ jobs:
         env:
           DATABASE_URL: postgres://relay:relay@localhost:5432/relay
           SQS_ENDPOINT: http://localhost:4566
+
+  node:
+    # The packages ship compiled JavaScript for Node; check it runs there, not only on Bun.
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [20, 22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - uses: actions/setup-node@v4
+        with: { node-version: "${{ matrix.node }}" }
+      - run: bun install --frozen-lockfile
+      - run: bun run build
+      - run: node scripts/smoke-node.mjs
