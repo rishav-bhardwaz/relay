@@ -34,6 +34,7 @@ const exported = [Outbox, RELAY_WORKER, RELAY_CONSUMER, RelayHealth];
  *   })
  */
 @Module({})
+// biome-ignore lint/complexity/noStaticOnlyClass: Nest dynamic modules are classes with static forRoot/forRootAsync.
 export class RelayModule {
   static forRoot(options: RelayModuleOptions): DynamicModule {
     return {
