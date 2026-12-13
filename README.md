@@ -1,5 +1,8 @@
 # relay
 
+[![npm](https://img.shields.io/npm/v/@riszzav/relay?label=%40riszzav%2Frelay)](https://www.npmjs.com/package/@riszzav/relay)
+[![license](https://img.shields.io/npm/l/@riszzav/relay)](LICENSE)
+
 Transactional outbox and idempotent inbox for TypeScript services on Postgres.
 
 Publish an event **in the same transaction** as the data change it describes.
@@ -33,6 +36,27 @@ message twice (every broker redelivers) charge twice, email twice, count twice.
 relay makes the event part of the transaction, then moves it with leases,
 retries and per-key ordering, and gives consumers an inbox that turns
 at-least-once delivery into exactly-once effects.
+
+## Install
+
+```bash
+bun add @riszzav/relay zod      # or: npm install @riszzav/relay zod
+```
+
+One package; each integration is a subpath, and needs its library only if you
+import it:
+
+```ts
+import { defineEvent, Outbox, RelayWorker } from "@riszzav/relay";
+import { PostgresOutboxStore } from "@riszzav/relay/postgres"; // pg, or Prisma below
+import { prismaSql, prismaTransaction } from "@riszzav/relay/prisma"; // @prisma/client
+import { RelayModule, OnRelayEvent } from "@riszzav/relay/nestjs"; // @nestjs/core
+import { SqsTransport } from "@riszzav/relay/sqs"; // @aws-sdk/client-sqs
+```
+
+Subpaths: `postgres`, `prisma`, `nestjs`, `sqs`, `bullmq`, `webhook`, `otel`,
+`testing`. The `relay` CLI comes with it. Every part is also published on its
+own, as below - [all packages on npm](https://www.npmjs.com/~riszzav).
 
 ## Packages
 
@@ -73,8 +97,7 @@ cover ids, envelopes, retries and the worker's ordering contract.
 ## Quick start (NestJS + Prisma + SQS)
 
 ```bash
-bun add @riszzav/relay-core @riszzav/relay-postgres @riszzav/relay-prisma \
-        @riszzav/relay-sqs @riszzav/relay-nestjs zod
+bun add @riszzav/relay zod @prisma/client @aws-sdk/client-sqs @nestjs/common @nestjs/core reflect-metadata
 bunx relay migrate --url "$DATABASE_URL"     # or: bunx relay sql > prisma/migrations/.../migration.sql
 ```
 
