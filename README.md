@@ -116,6 +116,23 @@ Alert on **lag** (`relay.outbox.lag`, the age of the oldest due message): it
 covers a stopped worker, a broken transport and a backlog in one number.
 `RelayHealth` in the NestJS module reports the same for readiness probes.
 
+## Stability
+
+relay follows semantic versioning from 1.0. The public API is what each
+package's entry points export - [`test/api.test.ts`](test/api.test.ts) pins it,
+so a removal or rename fails CI and needs a major release. Also covered:
+
+- **The database schema.** Migrations are forward-only and additive within a
+  major version; `relay migrate` and `relay sql` apply them. A 1.x worker reads
+  rows written by any 1.x publisher, so publishers and workers can be upgraded
+  in any order.
+- **The envelope and wire formats** (SQS attributes, BullMQ job data, webhook
+  body and headers). A consumer on 1.x accepts what any 1.x worker sends.
+
+Not covered: anything under `src/` not exported, the shape of log and error
+messages, and metric names marked experimental in the OpenTelemetry semantic
+conventions they follow.
+
 ## Docs
 
 - [Architecture](docs/ARCHITECTURE.md) - the data model, the claim query, failure handling, ordering
