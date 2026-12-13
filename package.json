@@ -15,7 +15,8 @@
     "infra:up": "docker compose up -d --wait",
     "infra:down": "docker compose down -v",
     "check": "bun run lint && bun run typecheck && bun run test",
-    "generate": "bun run --filter '*' generate"
+    "generate": "bun run --filter '*' generate",
+    "release:npm": "bun scripts/publish.ts"
   },
   "devDependencies": {
     "@aws-sdk/client-sqs": "^3.1189.0",

@@ -41,5 +41,8 @@
   },
   "scripts": {
     "generate": "prisma generate --schema test/prisma/schema.prisma"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
