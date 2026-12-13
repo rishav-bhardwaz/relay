@@ -1,0 +1,125 @@
+// Bun Snapshot v1, https://bun.sh/docs/test/snapshots
+
+exports[`public API: relay-core 1`] = `
+[
+  "Consumer: function",
+  "EventRegistry: function",
+  "EventValidationError: function",
+  "MalformedMessageError: function",
+  "Outbox: function",
+  "PermanentError: function",
+  "RelayError: function",
+  "RelayWorker: function",
+  "RetryPolicy: function",
+  "Router: function",
+  "UnknownEventError: function",
+  "combineObservers: function",
+  "createUuidv7: function",
+  "decodeEnvelope: function",
+  "defineEvent: function",
+  "encodeEnvelope: function",
+  "errorMessage: function",
+  "isPermanent: function",
+  "sleep: function",
+  "uuidv7: function",
+  "uuidv7Time: function",
+]
+`;
+
+exports[`public API: relay-core/testing 1`] = `
+[
+  "MemoryInbox: function",
+  "MemoryOutboxStore: function",
+  "MemoryTransport: function",
+  "MemoryTx: function",
+  "memoryTransaction: function",
+]
+`;
+
+exports[`public API: relay-postgres 1`] = `
+[
+  "MIGRATIONS: object",
+  "PgNotifyWaker: function",
+  "PostgresInbox: function",
+  "PostgresOutboxStore: function",
+  "migrate: function",
+  "notifyChannel: function",
+  "pgSql: function",
+  "pgTransaction: function",
+  "quoteSchema: function",
+]
+`;
+
+exports[`public API: relay-prisma 1`] = `
+[
+  "prismaClientOf: function",
+  "prismaSql: function",
+  "prismaTransaction: function",
+]
+`;
+
+exports[`public API: relay-sqs 1`] = `
+[
+  "SqsConsumer: function",
+  "SqsTransport: function",
+  "sqsLambdaHandler: function",
+]
+`;
+
+exports[`public API: relay-bullmq 1`] = `
+[
+  "BullMqTransport: function",
+  "DEFAULT_JOB_OPTIONS: object",
+  "createBullMqConsumer: function",
+  "relayProcessor: function",
+]
+`;
+
+exports[`public API: relay-webhook 1`] = `
+[
+  "BreakerRegistry: function",
+  "CircuitBreaker: function",
+  "HEADER_ID: string",
+  "HEADER_SIGNATURE: string",
+  "HEADER_TIMESTAMP: string",
+  "WebhookTransport: function",
+  "WebhookVerificationError: function",
+  "generateSecret: function",
+  "receiveWebhook: function",
+  "sign: function",
+  "signatureHeaders: function",
+  "verify: function",
+  "webhookBody: function",
+]
+`;
+
+exports[`public API: relay-nestjs 1`] = `
+[
+  "InjectRelayConsumer: function",
+  "InjectRelayWorker: function",
+  "OnRelayEvent: function",
+  "RELAY_CONSUMER: symbol",
+  "RELAY_OPTIONS: symbol",
+  "RELAY_WORKER: symbol",
+  "RelayHealth: function",
+  "RelayLifecycle: function",
+  "RelayModule: function",
+]
+`;
+
+exports[`public API: relay-otel 1`] = `
+[
+  "observeOutbox: function",
+  "otelHeaders: function",
+  "otelMiddleware: function",
+  "otelObserver: function",
+]
+`;
+
+exports[`public API: relay-cli 1`] = `
+[
+  "USAGE: string",
+  "parseDuration: function",
+  "run: function",
+]
+`;
