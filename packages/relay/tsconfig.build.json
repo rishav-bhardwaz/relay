@@ -1,0 +1,39 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist",
+    "composite": true,
+    "types": ["node"]
+  },
+  "include": ["src"],
+  "references": [
+    {
+      "path": "../relay-bullmq/tsconfig.build.json"
+    },
+    {
+      "path": "../relay-cli/tsconfig.build.json"
+    },
+    {
+      "path": "../relay-core/tsconfig.build.json"
+    },
+    {
+      "path": "../relay-nestjs/tsconfig.build.json"
+    },
+    {
+      "path": "../relay-otel/tsconfig.build.json"
+    },
+    {
+      "path": "../relay-postgres/tsconfig.build.json"
+    },
+    {
+      "path": "../relay-prisma/tsconfig.build.json"
+    },
+    {
+      "path": "../relay-sqs/tsconfig.build.json"
+    },
+    {
+      "path": "../relay-webhook/tsconfig.build.json"
+    }
+  ]
+}

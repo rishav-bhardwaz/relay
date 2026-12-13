@@ -27,3 +27,23 @@ for (const [name, load] of Object.entries(entryPoints)) {
     expect(surface).toMatchSnapshot();
   });
 }
+
+// The single package re-exports the parts unchanged: same names, same values.
+const single: Record<string, [string, string]> = {
+  ".": ["../packages/relay/src/index.ts", "../packages/relay-core/src/index.ts"],
+  "./testing": ["../packages/relay/src/testing.ts", "../packages/relay-core/src/testing.ts"],
+  ...Object.fromEntries(
+    ["postgres", "prisma", "nestjs", "sqs", "bullmq", "webhook", "otel"].map((part) => [
+      `./${part}`,
+      [`../packages/relay/src/${part}.ts`, `../packages/relay-${part}/src/index.ts`],
+    ]),
+  ),
+};
+
+for (const [subpath, [entry, part]] of Object.entries(single)) {
+  test(`@riszzav/relay${subpath.slice(1)} is relay's ${subpath === "." ? "core" : subpath.slice(2)}`, async () => {
+    const [a, b] = (await Promise.all([import(entry), import(part)])) as Record<string, unknown>[];
+    expect(Object.keys(a!).sort()).toEqual(Object.keys(b!).sort());
+    for (const key of Object.keys(b!)) expect(a![key]).toBe(b![key]);
+  });
+}

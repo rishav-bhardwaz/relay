@@ -9,6 +9,11 @@ for (const pkg of readdirSync(root)) {
   console.log(`${pkg.padEnd(16)} ${Object.keys(mod).length} exports`);
 }
 
+// The single package's subpaths that need no optional framework.
+for (const sub of ["testing", "postgres", "webhook"]) {
+  await import(pathToFileURL(`${root.pathname}relay/dist/${sub}.js`).href);
+}
+
 const core = await import(pathToFileURL(`${root.pathname}relay-core/dist/index.js`).href);
 const testing = await import(pathToFileURL(`${root.pathname}relay-core/dist/testing.js`).href);
 const { z } = await import("zod");

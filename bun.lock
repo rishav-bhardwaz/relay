@@ -27,11 +27,7 @@
         "@nestjs/core": "^12.6.3",
         "@prisma/adapter-pg": "^7.10.1",
         "@prisma/client": "7.10.1",
-        "@riszzav/relay-core": "workspace:*",
-        "@riszzav/relay-nestjs": "workspace:*",
-        "@riszzav/relay-postgres": "workspace:*",
-        "@riszzav/relay-prisma": "workspace:*",
-        "@riszzav/relay-sqs": "workspace:*",
+        "@riszzav/relay": "workspace:*",
         "pg": "^8.23.1",
         "prisma": "7.10.1",
         "reflect-metadata": "^0.2.2",
@@ -39,9 +35,48 @@
         "zod": "^4.6.7",
       },
     },
+    "packages/relay": {
+      "name": "@riszzav/relay",
+      "version": "1.1.0",
+      "bin": {
+        "relay": "./dist/cli.js",
+      },
+      "dependencies": {
+        "@riszzav/relay-bullmq": "workspace:*",
+        "@riszzav/relay-cli": "workspace:*",
+        "@riszzav/relay-core": "workspace:*",
+        "@riszzav/relay-nestjs": "workspace:*",
+        "@riszzav/relay-otel": "workspace:*",
+        "@riszzav/relay-postgres": "workspace:*",
+        "@riszzav/relay-prisma": "workspace:*",
+        "@riszzav/relay-sqs": "workspace:*",
+        "@riszzav/relay-webhook": "workspace:*",
+      },
+      "peerDependencies": {
+        "@aws-sdk/client-sqs": "^3.600.0",
+        "@nestjs/common": "^10.0.0 || ^11.0.0 || ^12.0.0",
+        "@nestjs/core": "^10.0.0 || ^11.0.0 || ^12.0.0",
+        "@opentelemetry/api": "^1.9.0",
+        "@prisma/client": ">=6.0.0",
+        "bullmq": ">=5.0.0",
+        "pg": ">=8.11",
+        "reflect-metadata": "^0.1.13 || ^0.2.0",
+        "zod": "^4.0.0",
+      },
+      "optionalPeers": [
+        "@aws-sdk/client-sqs",
+        "@nestjs/common",
+        "@nestjs/core",
+        "@opentelemetry/api",
+        "@prisma/client",
+        "bullmq",
+        "pg",
+        "reflect-metadata",
+      ],
+    },
     "packages/relay-bullmq": {
       "name": "@riszzav/relay-bullmq",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "dependencies": {
         "@riszzav/relay-core": "workspace:*",
       },
@@ -53,10 +88,13 @@
       "peerDependencies": {
         "bullmq": ">=5.0.0",
       },
+      "optionalPeers": [
+        "bullmq",
+      ],
     },
     "packages/relay-cli": {
       "name": "@riszzav/relay-cli",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "bin": {
         "relay": "./dist/cli.js",
       },
@@ -72,7 +110,7 @@
     },
     "packages/relay-core": {
       "name": "@riszzav/relay-core",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "devDependencies": {
         "fast-check": "^4.11.0",
         "zod": "^4.6.7",
@@ -83,7 +121,7 @@
     },
     "packages/relay-nestjs": {
       "name": "@riszzav/relay-nestjs",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "dependencies": {
         "@riszzav/relay-core": "workspace:*",
       },
@@ -101,10 +139,15 @@
         "@nestjs/core": "^10.0.0 || ^11.0.0 || ^12.0.0",
         "reflect-metadata": "^0.1.13 || ^0.2.0",
       },
+      "optionalPeers": [
+        "@nestjs/common",
+        "@nestjs/core",
+        "reflect-metadata",
+      ],
     },
     "packages/relay-otel": {
       "name": "@riszzav/relay-otel",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "dependencies": {
         "@riszzav/relay-core": "workspace:*",
       },
@@ -119,10 +162,13 @@
       "peerDependencies": {
         "@opentelemetry/api": "^1.9.0",
       },
+      "optionalPeers": [
+        "@opentelemetry/api",
+      ],
     },
     "packages/relay-postgres": {
       "name": "@riszzav/relay-postgres",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "dependencies": {
         "@riszzav/relay-core": "workspace:*",
       },
@@ -140,7 +186,7 @@
     },
     "packages/relay-prisma": {
       "name": "@riszzav/relay-prisma",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "dependencies": {
         "@riszzav/relay-core": "workspace:*",
       },
@@ -156,10 +202,13 @@
       "peerDependencies": {
         "@prisma/client": ">=6.0.0",
       },
+      "optionalPeers": [
+        "@prisma/client",
+      ],
     },
     "packages/relay-sqs": {
       "name": "@riszzav/relay-sqs",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "dependencies": {
         "@riszzav/relay-core": "workspace:*",
       },
@@ -170,10 +219,13 @@
       "peerDependencies": {
         "@aws-sdk/client-sqs": "^3.600.0",
       },
+      "optionalPeers": [
+        "@aws-sdk/client-sqs",
+      ],
     },
     "packages/relay-webhook": {
       "name": "@riszzav/relay-webhook",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "dependencies": {
         "@riszzav/relay-core": "workspace:*",
       },
@@ -332,6 +384,8 @@
     "@radix-ui/react-use-layout-effect": ["@radix-ui/react-use-layout-effect@1.1.1", "", { "peerDependencies": { "@types/react": "*", "react": "^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc" }, "optionalPeers": ["@types/react"] }, "sha512-RbJRS4UWQFkzHTTwVymMTUv8EqYhOp8dOOviLj2ugtTiXRaRQS7GLGxZTLL1jWhMeoSCf5zmcZkqTl9IiYfXcQ=="],
 
     "@relay-examples/nest-prisma-orders": ["@relay-examples/nest-prisma-orders@workspace:examples/nest-prisma-orders"],
+
+    "@riszzav/relay": ["@riszzav/relay@workspace:packages/relay"],
 
     "@riszzav/relay-bullmq": ["@riszzav/relay-bullmq@workspace:packages/relay-bullmq"],
 

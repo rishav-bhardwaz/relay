@@ -1,6 +1,6 @@
 {
   "name": "@riszzav/relay-sqs",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Amazon SQS for relay: a batching transport, a FIFO-aware consumer and a Lambda handler.",
   "license": "MIT",
   "type": "module",
@@ -36,5 +36,10 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "peerDependenciesMeta": {
+    "@aws-sdk/client-sqs": {
+      "optional": true
+    }
   }
 }
