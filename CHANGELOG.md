@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.0 - 2026-12-13
+
+First stable release. The public API, the database schema and the wire
+formats are now covered by semantic versioning (see the README's Stability
+section); `test/api.test.ts` pins every entry point.
+
+- Packages now build in dependency order (TypeScript project references); the
+  `build` step had depended on alphabetical order since 0.3.
+- CI runs the compiled packages on Node 20, 22 and 24.
+
 ## 0.9.0
 
 - Chaos suite on Postgres: four workers, three consumers, failing sends, lease

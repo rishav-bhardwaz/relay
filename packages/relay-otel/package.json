@@ -1,6 +1,6 @@
 {
   "name": "@rishav-bhardwaz/relay-otel",
-  "version": "0.9.0",
+  "version": "1.0.0",
   "description": "OpenTelemetry for relay: trace context across the outbox, consumer spans, delivery and lag metrics.",
   "license": "MIT",
   "type": "module",

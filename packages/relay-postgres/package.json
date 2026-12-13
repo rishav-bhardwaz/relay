@@ -1,6 +1,6 @@
 {
   "name": "@rishav-bhardwaz/relay-postgres",
-  "version": "0.9.0",
+  "version": "1.0.0",
   "description": "Postgres outbox and inbox for relay: SKIP LOCKED claims, leases, LISTEN/NOTIFY wake-ups.",
   "license": "MIT",
   "type": "module",

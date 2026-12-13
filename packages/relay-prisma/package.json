@@ -1,6 +1,6 @@
 {
   "name": "@rishav-bhardwaz/relay-prisma",
-  "version": "0.9.0",
+  "version": "1.0.0",
   "description": "Prisma for relay: run the outbox and inbox inside Prisma transactions (Prisma 6 and 7).",
   "license": "MIT",
   "type": "module",
