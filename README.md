@@ -1,7 +1,7 @@
 # relay
 
 [![npm](https://img.shields.io/npm/v/@riszzav/relay?label=%40riszzav%2Frelay)](https://www.npmjs.com/package/@riszzav/relay)
-[![license](https://img.shields.io/npm/l/@riszzav/relay)](LICENSE)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 Transactional outbox and idempotent inbox for TypeScript services on Postgres.
 
