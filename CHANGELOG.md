@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.0 - 2026-12-13
+
+- `@riszzav/relay`: the whole library in one install. Core at the root;
+  `postgres`, `prisma`, `nestjs`, `sqs`, `bullmq`, `webhook`, `otel` and
+  `testing` as subpaths; the `relay` CLI included. Each part is still
+  published on its own.
+- Framework peers (`@prisma/client`, `@nestjs/*`, `@aws-sdk/client-sqs`,
+  `bullmq`, `@opentelemetry/api`) are optional, so npm installs them only if
+  the app depends on them.
+- Packages are published to npm under `@riszzav`.
+
 ## 1.0.0 - 2026-12-13
 
 First stable release. The public API, the database schema and the wire
