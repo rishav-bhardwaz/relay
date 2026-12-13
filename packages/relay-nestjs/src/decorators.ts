@@ -1,5 +1,5 @@
 import { Inject, SetMetadata } from "@nestjs/common";
-import type { EventDefinition } from "@rishav-bhardwaz/relay-core";
+import type { EventDefinition } from "@riszzav/relay-core";
 import { RELAY_CONSUMER, RELAY_HANDLER, RELAY_WORKER } from "./tokens.js";
 
 /**

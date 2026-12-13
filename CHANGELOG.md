@@ -22,7 +22,7 @@ section); `test/api.test.ts` pins every entry point.
 
 ## 0.8.0
 
-- `@rishav-bhardwaz/relay-otel`: `otelHeaders` (W3C trace context into every
+- `@riszzav/relay-otel`: `otelHeaders` (W3C trace context into every
   envelope), `otelMiddleware` (a CONSUMER span per message, parented to the
   publisher's trace), `otelObserver` (published / delivered / retried / dead /
   consumed counters, delivery-age and handler-duration histograms) and
@@ -30,14 +30,14 @@ section); `test/api.test.ts` pins every entry point.
 
 ## 0.7.0
 
-- `@rishav-bhardwaz/relay-cli`: `relay migrate`, `relay sql` (migration SQL for
+- `@riszzav/relay-cli`: `relay migrate`, `relay sql` (migration SQL for
   Prisma Migrate and other tools), `relay stats` (exits 1 while dead letters
   exist, for cron alerts), `relay dead list`, `relay dead replay` (`--type`,
   `--id`, `--limit`, `--dry-run`) and `relay purge --delivered 7d --inbox 14d`.
 
 ## 0.6.0
 
-- `@rishav-bhardwaz/relay-prisma`: `prismaSql`, `prismaTransaction` and
+- `@riszzav/relay-prisma`: `prismaSql`, `prismaTransaction` and
   `prismaClientOf` (handlers write through the typed transaction client).
   Structural types: Prisma 6 and 7, any generated output path.
 - `relay-postgres`: the migration lock no longer returns a `void` column, which
@@ -47,7 +47,7 @@ section); `test/api.test.ts` pins every entry point.
 
 ## 0.5.0
 
-- `@rishav-bhardwaz/relay-webhook`: Standard Webhooks signing and verification
+- `@riszzav/relay-webhook`: Standard Webhooks signing and verification
   (secret rotation, replay window, timing-safe compare), `WebhookTransport`
   (2xx delivered; 5xx, timeouts, 408/409/425/429 retried; other 4xx and
   redirects permanent), per-origin circuit breakers, and `receiveWebhook` for
@@ -55,7 +55,7 @@ section); `test/api.test.ts` pins every entry point.
 
 ## 0.4.0
 
-- `@rishav-bhardwaz/relay-nestjs`: global `RelayModule` (`forRoot`,
+- `@riszzav/relay-nestjs`: global `RelayModule` (`forRoot`,
   `forRootAsync`) providing `Outbox`, an optional managed `RelayWorker` and
   `Consumer`, `@OnRelayEvent` handler discovery, inbound sources started after
   handlers and stopped before the worker, and `RelayHealth`. Works with NestJS
@@ -63,14 +63,14 @@ section); `test/api.test.ts` pins every entry point.
 
 ## 0.3.0
 
-- `@rishav-bhardwaz/relay-bullmq`: `BullMqTransport` (envelope id as job id,
+- `@riszzav/relay-bullmq`: `BullMqTransport` (envelope id as job id,
   jittered exponential back-off by default) and `createBullMqConsumer` /
   `relayProcessor` (permanent failures become `UnrecoverableError`). Delivery
   through BullMQ is unordered; use SQS FIFO for per-key order.
 
 ## 0.2.0
 
-- `@rishav-bhardwaz/relay-sqs`: `SqsTransport` (batches of ten; on FIFO queues the
+- `@riszzav/relay-sqs`: `SqsTransport` (batches of ten; on FIFO queues the
   ordering key is the message group and the envelope id the deduplication id),
   `SqsConsumer` (long polling, visibility heartbeat, exponential back-off,
   dead-letter queue, FIFO group ordering) and `sqsLambdaHandler` (partial batch
@@ -80,10 +80,10 @@ section); `test/api.test.ts` pins every entry point.
 
 ## 0.1.0
 
-- `@rishav-bhardwaz/relay-core`: `defineEvent` and `EventRegistry` (zod payloads,
+- `@riszzav/relay-core`: `defineEvent` and `EventRegistry` (zod payloads,
   versioned types, ordering keys), the wire envelope, UUIDv7 ids, `Outbox`,
   `RelayWorker` with full-jitter retries and dead letters, `Router`, `Consumer`
   with inbox dedupe, and in-memory implementations under `/testing`.
-- `@rishav-bhardwaz/relay-postgres`: migrations, `PostgresOutboxStore`
+- `@riszzav/relay-postgres`: migrations, `PostgresOutboxStore`
   (`SKIP LOCKED` claims, leases, fenced settles, per-key ordering),
   `PostgresInbox`, `PgNotifyWaker`, and `pg` adapters.

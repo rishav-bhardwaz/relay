@@ -1,4 +1,4 @@
-import { defineEvent } from "@rishav-bhardwaz/relay-core";
+import { defineEvent } from "@riszzav/relay-core";
 import { z } from "zod";
 
 /** Shared by the publisher (orders) and the consumer (receipts). */

@@ -1,4 +1,4 @@
-# @rishav-bhardwaz/relay-bullmq
+# @riszzav/relay-bullmq
 
 BullMQ for relay: a transport that enqueues with the envelope id as job id, and a worker factory.
 

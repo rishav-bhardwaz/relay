@@ -1,5 +1,5 @@
 {
-  "name": "@rishav-bhardwaz/relay-otel",
+  "name": "@riszzav/relay-otel",
   "version": "1.0.0",
   "description": "OpenTelemetry for relay: trace context across the outbox, consumer spans, delivery and lag metrics.",
   "license": "MIT",
@@ -25,7 +25,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@rishav-bhardwaz/relay-core": "workspace:*"
+    "@riszzav/relay-core": "workspace:*"
   },
   "peerDependencies": {
     "@opentelemetry/api": "^1.9.0"

@@ -1,9 +1,4 @@
-import {
-  type Envelope,
-  errorMessage,
-  type SendResult,
-  type Transport,
-} from "@rishav-bhardwaz/relay-core";
+import { type Envelope, errorMessage, type SendResult, type Transport } from "@riszzav/relay-core";
 import type { JobsOptions, Queue } from "bullmq";
 
 export interface BullMqTransportOptions {

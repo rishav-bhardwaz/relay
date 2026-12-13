@@ -8,19 +8,13 @@ import {
   InMemorySpanExporter,
   SimpleSpanProcessor,
 } from "@opentelemetry/sdk-trace-base";
-import {
-  Consumer,
-  combineObservers,
-  defineEvent,
-  Outbox,
-  RelayWorker,
-} from "@rishav-bhardwaz/relay-core";
+import { Consumer, combineObservers, defineEvent, Outbox, RelayWorker } from "@riszzav/relay-core";
 import {
   MemoryInbox,
   MemoryOutboxStore,
   MemoryTransport,
   memoryTransaction,
-} from "@rishav-bhardwaz/relay-core/testing";
+} from "@riszzav/relay-core/testing";
 import { z } from "zod";
 import { observeOutbox, otelObserver } from "../src/metrics.ts";
 import { otelHeaders, otelMiddleware } from "../src/tracing.ts";

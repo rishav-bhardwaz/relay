@@ -7,7 +7,7 @@ import type {
   RelayObserver,
   RelayWorkerOptions,
   Transactor,
-} from "@rishav-bhardwaz/relay-core";
+} from "@riszzav/relay-core";
 
 /** Something with a start/stop lifecycle that feeds the consumer: SqsConsumer, a BullMQ Worker adapter... */
 export interface InboundSource {

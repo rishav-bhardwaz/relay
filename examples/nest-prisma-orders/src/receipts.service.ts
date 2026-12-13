@@ -1,7 +1,7 @@
 import { Injectable } from "@nestjs/common";
-import type { HandlerContext, PayloadOf } from "@rishav-bhardwaz/relay-core";
-import { OnRelayEvent } from "@rishav-bhardwaz/relay-nestjs";
-import { prismaClientOf } from "@rishav-bhardwaz/relay-prisma";
+import type { HandlerContext, PayloadOf } from "@riszzav/relay-core";
+import { OnRelayEvent } from "@riszzav/relay-nestjs";
+import { prismaClientOf } from "@riszzav/relay-prisma";
 import { OrderPaid } from "./events.ts";
 import type { PrismaClient } from "./generated/prisma/client.ts";
 

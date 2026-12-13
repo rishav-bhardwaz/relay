@@ -1,8 +1,8 @@
 import { afterAll, beforeAll, describe, expect, test } from "bun:test";
 import { randomBytes } from "node:crypto";
 import { PrismaPg } from "@prisma/adapter-pg";
-import { Consumer, defineEvent, Outbox } from "@rishav-bhardwaz/relay-core";
-import { migrate, PostgresInbox, PostgresOutboxStore } from "@rishav-bhardwaz/relay-postgres";
+import { Consumer, defineEvent, Outbox } from "@riszzav/relay-core";
+import { migrate, PostgresInbox, PostgresOutboxStore } from "@riszzav/relay-postgres";
 import pg from "pg";
 import { z } from "zod";
 import { prismaClientOf, prismaSql, prismaTransaction } from "../src/index.ts";

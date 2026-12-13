@@ -1,4 +1,4 @@
-# @rishav-bhardwaz/relay-webhook
+# @riszzav/relay-webhook
 
 Signed webhooks for relay: Standard Webhooks signing and verification, per-endpoint circuit breakers.
 

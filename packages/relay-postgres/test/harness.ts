@@ -1,6 +1,6 @@
 import { afterAll, beforeAll } from "bun:test";
 import { randomBytes } from "node:crypto";
-import { Outbox, type Sql } from "@rishav-bhardwaz/relay-core";
+import { Outbox, type Sql } from "@riszzav/relay-core";
 import pg from "pg";
 import { migrate } from "../src/migrate.ts";
 import { pgSql, pgTransaction } from "../src/pg.ts";

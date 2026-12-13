@@ -1,4 +1,4 @@
-# @rishav-bhardwaz/relay-cli
+# @riszzav/relay-cli
 
 The relay command line: migrate, print SQL, inspect lag, list and replay dead letters, purge.
 

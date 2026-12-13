@@ -1,6 +1,6 @@
 import { afterAll, describe, expect, test } from "bun:test";
-import { Consumer, defineEvent, type Envelope, uuidv7 } from "@rishav-bhardwaz/relay-core";
-import { MemoryInbox, memoryTransaction } from "@rishav-bhardwaz/relay-core/testing";
+import { Consumer, defineEvent, type Envelope, uuidv7 } from "@riszzav/relay-core";
+import { MemoryInbox, memoryTransaction } from "@riszzav/relay-core/testing";
 import { z } from "zod";
 import { receiveWebhook } from "../src/receiver.ts";
 import { generateSecret, WebhookVerificationError } from "../src/signing.ts";

@@ -1,5 +1,5 @@
 {
-  "name": "@rishav-bhardwaz/relay-nestjs",
+  "name": "@riszzav/relay-nestjs",
   "version": "1.0.0",
   "description": "NestJS module for relay: injectable Outbox, @OnRelayEvent handlers, managed worker lifecycle, health.",
   "license": "MIT",
@@ -25,7 +25,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@rishav-bhardwaz/relay-core": "workspace:*"
+    "@riszzav/relay-core": "workspace:*"
   },
   "peerDependencies": {
     "@nestjs/common": "^10.0.0 || ^11.0.0 || ^12.0.0",

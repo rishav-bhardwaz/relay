@@ -1,4 +1,4 @@
-# @rishav-bhardwaz/relay-otel
+# @riszzav/relay-otel
 
 OpenTelemetry for relay: trace context across the outbox, consumer spans, delivery and lag metrics.
 

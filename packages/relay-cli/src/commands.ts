@@ -1,12 +1,12 @@
 import { parseArgs } from "node:util";
-import type { DeadLetter, Sql, Transactor } from "@rishav-bhardwaz/relay-core";
+import type { DeadLetter, Sql, Transactor } from "@riszzav/relay-core";
 import {
   MIGRATIONS,
   migrate,
   PostgresInbox,
   PostgresOutboxStore,
   quoteSchema,
-} from "@rishav-bhardwaz/relay-postgres";
+} from "@riszzav/relay-postgres";
 import { parseDuration } from "./duration.js";
 
 export const USAGE = `relay - operate a relay outbox on Postgres

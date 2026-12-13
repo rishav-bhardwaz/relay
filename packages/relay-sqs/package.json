@@ -1,5 +1,5 @@
 {
-  "name": "@rishav-bhardwaz/relay-sqs",
+  "name": "@riszzav/relay-sqs",
   "version": "1.0.0",
   "description": "Amazon SQS for relay: a batching transport, a FIFO-aware consumer and a Lambda handler.",
   "license": "MIT",
@@ -25,7 +25,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@rishav-bhardwaz/relay-core": "workspace:*"
+    "@riszzav/relay-core": "workspace:*"
   },
   "peerDependencies": {
     "@aws-sdk/client-sqs": "^3.600.0"

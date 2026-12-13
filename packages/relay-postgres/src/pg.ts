@@ -1,4 +1,4 @@
-import type { Sql, Transactor } from "@rishav-bhardwaz/relay-core";
+import type { Sql, Transactor } from "@riszzav/relay-core";
 
 /** Anything shaped like a `pg` Client or Pool. No hard dependency on `pg`. */
 export interface PgQueryable {

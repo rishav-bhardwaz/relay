@@ -1,4 +1,4 @@
-import { sleep, type Waker } from "@rishav-bhardwaz/relay-core";
+import { sleep, type Waker } from "@riszzav/relay-core";
 import { notifyChannel } from "./schema.js";
 
 /** A dedicated connection that can LISTEN - a `pg` Client fits. */

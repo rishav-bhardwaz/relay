@@ -1,9 +1,9 @@
 import { SQSClient } from "@aws-sdk/client-sqs";
 import { Global, Module } from "@nestjs/common";
-import { RelayModule } from "@rishav-bhardwaz/relay-nestjs";
-import { PostgresInbox, PostgresOutboxStore } from "@rishav-bhardwaz/relay-postgres";
-import { prismaSql, prismaTransaction } from "@rishav-bhardwaz/relay-prisma";
-import { SqsConsumer, SqsTransport } from "@rishav-bhardwaz/relay-sqs";
+import { RelayModule } from "@riszzav/relay-nestjs";
+import { PostgresInbox, PostgresOutboxStore } from "@riszzav/relay-postgres";
+import { prismaSql, prismaTransaction } from "@riszzav/relay-prisma";
+import { SqsConsumer, SqsTransport } from "@riszzav/relay-sqs";
 import { config } from "./config.ts";
 import { OrdersService } from "./orders.service.ts";
 import { PrismaService } from "./prisma.service.ts";

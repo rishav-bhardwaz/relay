@@ -1,4 +1,4 @@
-# @rishav-bhardwaz/relay-postgres
+# @riszzav/relay-postgres
 
 Postgres outbox and inbox for relay: SKIP LOCKED claims, leases, LISTEN/NOTIFY wake-ups.
 

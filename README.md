@@ -73,8 +73,8 @@ cover ids, envelopes, retries and the worker's ordering contract.
 ## Quick start (NestJS + Prisma + SQS)
 
 ```bash
-bun add @rishav-bhardwaz/relay-core @rishav-bhardwaz/relay-postgres @rishav-bhardwaz/relay-prisma \
-        @rishav-bhardwaz/relay-sqs @rishav-bhardwaz/relay-nestjs zod
+bun add @riszzav/relay-core @riszzav/relay-postgres @riszzav/relay-prisma \
+        @riszzav/relay-sqs @riszzav/relay-nestjs zod
 bunx relay migrate --url "$DATABASE_URL"     # or: bunx relay sql > prisma/migrations/.../migration.sql
 ```
 

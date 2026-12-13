@@ -6,7 +6,7 @@ import {
   type Tracer,
   trace,
 } from "@opentelemetry/api";
-import type { ConsumeMiddleware, ConsumeOutcome } from "@rishav-bhardwaz/relay-core";
+import type { ConsumeMiddleware, ConsumeOutcome } from "@riszzav/relay-core";
 
 /**
  * For `new Outbox({ headers: otelHeaders })`: writes the active trace context
@@ -32,7 +32,7 @@ export interface TracingOptions {
  * Handler work inside it (Prisma, HTTP) nests under it automatically.
  */
 export function otelMiddleware(options: TracingOptions = {}): ConsumeMiddleware {
-  const tracer = options.tracer ?? trace.getTracer("@rishav-bhardwaz/relay-otel");
+  const tracer = options.tracer ?? trace.getTracer("@riszzav/relay-otel");
   const system = options.system ?? "relay";
   return (envelope, next) => {
     const parent = propagation.extract(context.active(), envelope.headers);

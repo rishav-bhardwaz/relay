@@ -1,7 +1,7 @@
 import { afterAll, describe, expect, test } from "bun:test";
 import { SendMessageCommand } from "@aws-sdk/client-sqs";
-import { Consumer, decodeEnvelope, encodeEnvelope } from "@rishav-bhardwaz/relay-core";
-import { MemoryInbox, memoryTransaction } from "@rishav-bhardwaz/relay-core/testing";
+import { Consumer, decodeEnvelope, encodeEnvelope } from "@riszzav/relay-core";
+import { MemoryInbox, memoryTransaction } from "@riszzav/relay-core/testing";
 import { SqsConsumer } from "../src/consumer.ts";
 import { SqsTransport } from "../src/transport.ts";
 import { client, drain, dropQueues, envelope, OrderPaid, queue, sqsAvailable } from "./harness.ts";

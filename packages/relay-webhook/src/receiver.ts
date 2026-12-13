@@ -1,4 +1,4 @@
-import type { Envelope } from "@rishav-bhardwaz/relay-core";
+import type { Envelope } from "@riszzav/relay-core";
 import { type VerifyOptions, verify, WebhookVerificationError } from "./signing.js";
 
 type HeaderBag = Headers | Record<string, string | string[] | undefined>;

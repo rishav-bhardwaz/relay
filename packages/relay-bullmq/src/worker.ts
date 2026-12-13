@@ -4,7 +4,7 @@ import {
   decodeEnvelope,
   errorMessage,
   isPermanent,
-} from "@rishav-bhardwaz/relay-core";
+} from "@riszzav/relay-core";
 import {
   type ConnectionOptions,
   type Job,

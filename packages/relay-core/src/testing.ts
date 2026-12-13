@@ -3,7 +3,7 @@
  * same rules as the Postgres store (leases, per-key order, dedupe, rollback)
  * so a handler tested here behaves the same in production.
  *
- *   import { memoryRelay } from "@rishav-bhardwaz/relay-core/testing";
+ *   import { memoryRelay } from "@riszzav/relay-core/testing";
  */
 import type { Envelope } from "./envelope.js";
 import type {

@@ -6,13 +6,13 @@
 import { expect, test } from "bun:test";
 
 const entryPoints = {
-  "relay-core": () => import("@rishav-bhardwaz/relay-core"),
-  "relay-core/testing": () => import("@rishav-bhardwaz/relay-core/testing"),
-  "relay-postgres": () => import("@rishav-bhardwaz/relay-postgres"),
+  "relay-core": () => import("@riszzav/relay-core"),
+  "relay-core/testing": () => import("@riszzav/relay-core/testing"),
+  "relay-postgres": () => import("@riszzav/relay-postgres"),
   "relay-prisma": () => import("../packages/relay-prisma/src/index.ts"),
-  "relay-sqs": () => import("@rishav-bhardwaz/relay-sqs"),
+  "relay-sqs": () => import("@riszzav/relay-sqs"),
   "relay-bullmq": () => import("../packages/relay-bullmq/src/index.ts"),
-  "relay-webhook": () => import("@rishav-bhardwaz/relay-webhook"),
+  "relay-webhook": () => import("@riszzav/relay-webhook"),
   "relay-nestjs": () => import("../packages/relay-nestjs/src/index.ts"),
   "relay-otel": () => import("../packages/relay-otel/src/index.ts"),
   "relay-cli": () => import("../packages/relay-cli/src/index.ts"),

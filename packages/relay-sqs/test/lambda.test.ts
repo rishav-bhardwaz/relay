@@ -1,6 +1,6 @@
 import { describe, expect, test } from "bun:test";
-import { Consumer, encodeEnvelope } from "@rishav-bhardwaz/relay-core";
-import { MemoryInbox, memoryTransaction } from "@rishav-bhardwaz/relay-core/testing";
+import { Consumer, encodeEnvelope } from "@riszzav/relay-core";
+import { MemoryInbox, memoryTransaction } from "@riszzav/relay-core/testing";
 import { inGroups } from "../src/groups.ts";
 import { type SqsRecord, sqsLambdaHandler } from "../src/lambda.ts";
 import { envelope, OrderPaid } from "./harness.ts";

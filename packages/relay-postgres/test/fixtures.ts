@@ -1,4 +1,4 @@
-import { defineEvent } from "@rishav-bhardwaz/relay-core";
+import { defineEvent } from "@riszzav/relay-core";
 import { z } from "zod";
 
 export const OrderPaid = defineEvent(

@@ -19,14 +19,14 @@ import {
   RetryPolicy,
   type SendResult,
   type Transport,
-} from "@rishav-bhardwaz/relay-core";
+} from "@riszzav/relay-core";
 import {
   migrate,
   PostgresInbox,
   PostgresOutboxStore,
   pgSql,
   pgTransaction,
-} from "@rishav-bhardwaz/relay-postgres";
+} from "@riszzav/relay-postgres";
 import pg from "pg";
 import { z } from "zod";
 

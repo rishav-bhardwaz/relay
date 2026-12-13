@@ -6,7 +6,7 @@ import {
   SendMessageCommand,
   type SQSClient,
 } from "@aws-sdk/client-sqs";
-import { type Consumer, errorMessage, isPermanent, sleep } from "@rishav-bhardwaz/relay-core";
+import { type Consumer, errorMessage, isPermanent, sleep } from "@riszzav/relay-core";
 import { inGroups } from "./groups.js";
 
 export interface SqsConsumerOptions {

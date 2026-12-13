@@ -1,13 +1,7 @@
 import { afterAll, describe, expect, test } from "bun:test";
 import { randomBytes } from "node:crypto";
-import {
-  Consumer,
-  defineEvent,
-  type Envelope,
-  PermanentError,
-  uuidv7,
-} from "@rishav-bhardwaz/relay-core";
-import { MemoryInbox, memoryTransaction } from "@rishav-bhardwaz/relay-core/testing";
+import { Consumer, defineEvent, type Envelope, PermanentError, uuidv7 } from "@riszzav/relay-core";
+import { MemoryInbox, memoryTransaction } from "@riszzav/relay-core/testing";
 import { Queue, QueueEvents } from "bullmq";
 import { Redis } from "ioredis";
 import { z } from "zod";

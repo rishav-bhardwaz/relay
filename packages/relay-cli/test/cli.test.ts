@@ -1,7 +1,7 @@
 import { afterAll, beforeAll, describe, expect, test } from "bun:test";
 import { randomBytes } from "node:crypto";
-import { defineEvent, Outbox } from "@rishav-bhardwaz/relay-core";
-import { PostgresOutboxStore, pgSql, pgTransaction } from "@rishav-bhardwaz/relay-postgres";
+import { defineEvent, Outbox } from "@riszzav/relay-core";
+import { PostgresOutboxStore, pgSql, pgTransaction } from "@riszzav/relay-postgres";
 import pg from "pg";
 import { z } from "zod";
 import { type Connect, run } from "../src/commands.ts";

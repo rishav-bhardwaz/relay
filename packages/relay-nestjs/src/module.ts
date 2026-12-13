@@ -1,6 +1,6 @@
 import { type DynamicModule, Module, type Provider } from "@nestjs/common";
 import { DiscoveryModule } from "@nestjs/core";
-import { Outbox } from "@rishav-bhardwaz/relay-core";
+import { Outbox } from "@riszzav/relay-core";
 import { RelayHealth } from "./health.js";
 import { createConsumer, createWorker, RelayLifecycle } from "./lifecycle.js";
 import type { RelayModuleAsyncOptions, RelayModuleOptions } from "./options.js";

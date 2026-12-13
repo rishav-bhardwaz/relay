@@ -18,16 +18,16 @@ import {
   RelayWorker,
   RetryPolicy,
   Router,
-} from "@rishav-bhardwaz/relay-core";
+} from "@riszzav/relay-core";
 import {
   migrate,
   PostgresInbox,
   PostgresOutboxStore,
   pgSql,
   pgTransaction,
-} from "@rishav-bhardwaz/relay-postgres";
-import { SqsConsumer, SqsTransport } from "@rishav-bhardwaz/relay-sqs";
-import { generateSecret, receiveWebhook, WebhookTransport } from "@rishav-bhardwaz/relay-webhook";
+} from "@riszzav/relay-postgres";
+import { SqsConsumer, SqsTransport } from "@riszzav/relay-sqs";
+import { generateSecret, receiveWebhook, WebhookTransport } from "@riszzav/relay-webhook";
 import pg from "pg";
 import { z } from "zod";
 

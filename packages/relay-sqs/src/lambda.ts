@@ -1,4 +1,4 @@
-import { type Consumer, isPermanent } from "@rishav-bhardwaz/relay-core";
+import { type Consumer, isPermanent } from "@riszzav/relay-core";
 import { inGroups } from "./groups.js";
 
 /** The parts of an SQS Lambda event relay reads. Structural: no aws-lambda types needed. */

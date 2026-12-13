@@ -1,5 +1,5 @@
 {
-  "name": "@rishav-bhardwaz/relay-webhook",
+  "name": "@riszzav/relay-webhook",
   "version": "1.0.0",
   "description": "Signed webhooks for relay: Standard Webhooks signing and verification, per-endpoint circuit breakers.",
   "license": "MIT",
@@ -25,7 +25,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@rishav-bhardwaz/relay-core": "workspace:*"
+    "@riszzav/relay-core": "workspace:*"
   },
   "peerDependencies": {},
   "devDependencies": {

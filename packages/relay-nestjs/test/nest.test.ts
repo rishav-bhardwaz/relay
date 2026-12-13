@@ -9,13 +9,13 @@ import {
   Outbox,
   type PayloadOf,
   type RelayWorker,
-} from "@rishav-bhardwaz/relay-core";
+} from "@riszzav/relay-core";
 import {
   MemoryInbox,
   MemoryOutboxStore,
   MemoryTransport,
   memoryTransaction,
-} from "@rishav-bhardwaz/relay-core/testing";
+} from "@riszzav/relay-core/testing";
 import { z } from "zod";
 import { InjectRelayConsumer, InjectRelayWorker, OnRelayEvent } from "../src/decorators.ts";
 import { RelayHealth } from "../src/health.ts";

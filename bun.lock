@@ -7,10 +7,10 @@
       "devDependencies": {
         "@aws-sdk/client-sqs": "^3.1189.0",
         "@biomejs/biome": "^2.6.11",
-        "@rishav-bhardwaz/relay-core": "workspace:*",
-        "@rishav-bhardwaz/relay-postgres": "workspace:*",
-        "@rishav-bhardwaz/relay-sqs": "workspace:*",
-        "@rishav-bhardwaz/relay-webhook": "workspace:*",
+        "@riszzav/relay-core": "workspace:*",
+        "@riszzav/relay-postgres": "workspace:*",
+        "@riszzav/relay-sqs": "workspace:*",
+        "@riszzav/relay-webhook": "workspace:*",
         "@types/bun": "^1.4.5",
         "@types/node": "^26.6.12",
         "@types/pg": "^8.23.1",
@@ -27,11 +27,11 @@
         "@nestjs/core": "^12.6.3",
         "@prisma/adapter-pg": "^7.10.1",
         "@prisma/client": "7.10.1",
-        "@rishav-bhardwaz/relay-core": "workspace:*",
-        "@rishav-bhardwaz/relay-nestjs": "workspace:*",
-        "@rishav-bhardwaz/relay-postgres": "workspace:*",
-        "@rishav-bhardwaz/relay-prisma": "workspace:*",
-        "@rishav-bhardwaz/relay-sqs": "workspace:*",
+        "@riszzav/relay-core": "workspace:*",
+        "@riszzav/relay-nestjs": "workspace:*",
+        "@riszzav/relay-postgres": "workspace:*",
+        "@riszzav/relay-prisma": "workspace:*",
+        "@riszzav/relay-sqs": "workspace:*",
         "pg": "^8.23.1",
         "prisma": "7.10.1",
         "reflect-metadata": "^0.2.2",
@@ -40,10 +40,10 @@
       },
     },
     "packages/relay-bullmq": {
-      "name": "@rishav-bhardwaz/relay-bullmq",
-      "version": "0.8.0",
+      "name": "@riszzav/relay-bullmq",
+      "version": "1.0.0",
       "dependencies": {
-        "@rishav-bhardwaz/relay-core": "workspace:*",
+        "@riszzav/relay-core": "workspace:*",
       },
       "devDependencies": {
         "bullmq": "^6.7.14",
@@ -55,14 +55,14 @@
       },
     },
     "packages/relay-cli": {
-      "name": "@rishav-bhardwaz/relay-cli",
-      "version": "0.8.0",
+      "name": "@riszzav/relay-cli",
+      "version": "1.0.0",
       "bin": {
         "relay": "./dist/cli.js",
       },
       "dependencies": {
-        "@rishav-bhardwaz/relay-core": "workspace:*",
-        "@rishav-bhardwaz/relay-postgres": "workspace:*",
+        "@riszzav/relay-core": "workspace:*",
+        "@riszzav/relay-postgres": "workspace:*",
         "pg": "^8.23.1",
       },
       "devDependencies": {
@@ -71,8 +71,8 @@
       },
     },
     "packages/relay-core": {
-      "name": "@rishav-bhardwaz/relay-core",
-      "version": "0.8.0",
+      "name": "@riszzav/relay-core",
+      "version": "1.0.0",
       "devDependencies": {
         "fast-check": "^4.11.0",
         "zod": "^4.6.7",
@@ -82,10 +82,10 @@
       },
     },
     "packages/relay-nestjs": {
-      "name": "@rishav-bhardwaz/relay-nestjs",
-      "version": "0.8.0",
+      "name": "@riszzav/relay-nestjs",
+      "version": "1.0.0",
       "dependencies": {
-        "@rishav-bhardwaz/relay-core": "workspace:*",
+        "@riszzav/relay-core": "workspace:*",
       },
       "devDependencies": {
         "@nestjs/common": "^12.6.3",
@@ -103,10 +103,10 @@
       },
     },
     "packages/relay-otel": {
-      "name": "@rishav-bhardwaz/relay-otel",
-      "version": "0.8.0",
+      "name": "@riszzav/relay-otel",
+      "version": "1.0.0",
       "dependencies": {
-        "@rishav-bhardwaz/relay-core": "workspace:*",
+        "@riszzav/relay-core": "workspace:*",
       },
       "devDependencies": {
         "@opentelemetry/api": "^1.10.0",
@@ -121,10 +121,10 @@
       },
     },
     "packages/relay-postgres": {
-      "name": "@rishav-bhardwaz/relay-postgres",
-      "version": "0.8.0",
+      "name": "@riszzav/relay-postgres",
+      "version": "1.0.0",
       "dependencies": {
-        "@rishav-bhardwaz/relay-core": "workspace:*",
+        "@riszzav/relay-core": "workspace:*",
       },
       "devDependencies": {
         "@types/pg": "^8.23.1",
@@ -139,15 +139,15 @@
       ],
     },
     "packages/relay-prisma": {
-      "name": "@rishav-bhardwaz/relay-prisma",
-      "version": "0.8.0",
+      "name": "@riszzav/relay-prisma",
+      "version": "1.0.0",
       "dependencies": {
-        "@rishav-bhardwaz/relay-core": "workspace:*",
+        "@riszzav/relay-core": "workspace:*",
       },
       "devDependencies": {
         "@prisma/adapter-pg": "^7.10.1",
         "@prisma/client": "7.10.1",
-        "@rishav-bhardwaz/relay-postgres": "workspace:*",
+        "@riszzav/relay-postgres": "workspace:*",
         "@types/pg": "^8.23.1",
         "pg": "^8.23.1",
         "prisma": "7.10.1",
@@ -158,10 +158,10 @@
       },
     },
     "packages/relay-sqs": {
-      "name": "@rishav-bhardwaz/relay-sqs",
-      "version": "0.8.0",
+      "name": "@riszzav/relay-sqs",
+      "version": "1.0.0",
       "dependencies": {
-        "@rishav-bhardwaz/relay-core": "workspace:*",
+        "@riszzav/relay-core": "workspace:*",
       },
       "devDependencies": {
         "@aws-sdk/client-sqs": "^3.1189.0",
@@ -172,10 +172,10 @@
       },
     },
     "packages/relay-webhook": {
-      "name": "@rishav-bhardwaz/relay-webhook",
-      "version": "0.8.0",
+      "name": "@riszzav/relay-webhook",
+      "version": "1.0.0",
       "dependencies": {
-        "@rishav-bhardwaz/relay-core": "workspace:*",
+        "@riszzav/relay-core": "workspace:*",
       },
       "devDependencies": {
         "zod": "^4.6.7",
@@ -333,23 +333,23 @@
 
     "@relay-examples/nest-prisma-orders": ["@relay-examples/nest-prisma-orders@workspace:examples/nest-prisma-orders"],
 
-    "@rishav-bhardwaz/relay-bullmq": ["@rishav-bhardwaz/relay-bullmq@workspace:packages/relay-bullmq"],
+    "@riszzav/relay-bullmq": ["@riszzav/relay-bullmq@workspace:packages/relay-bullmq"],
 
-    "@rishav-bhardwaz/relay-cli": ["@rishav-bhardwaz/relay-cli@workspace:packages/relay-cli"],
+    "@riszzav/relay-cli": ["@riszzav/relay-cli@workspace:packages/relay-cli"],
 
-    "@rishav-bhardwaz/relay-core": ["@rishav-bhardwaz/relay-core@workspace:packages/relay-core"],
+    "@riszzav/relay-core": ["@riszzav/relay-core@workspace:packages/relay-core"],
 
-    "@rishav-bhardwaz/relay-nestjs": ["@rishav-bhardwaz/relay-nestjs@workspace:packages/relay-nestjs"],
+    "@riszzav/relay-nestjs": ["@riszzav/relay-nestjs@workspace:packages/relay-nestjs"],
 
-    "@rishav-bhardwaz/relay-otel": ["@rishav-bhardwaz/relay-otel@workspace:packages/relay-otel"],
+    "@riszzav/relay-otel": ["@riszzav/relay-otel@workspace:packages/relay-otel"],
 
-    "@rishav-bhardwaz/relay-postgres": ["@rishav-bhardwaz/relay-postgres@workspace:packages/relay-postgres"],
+    "@riszzav/relay-postgres": ["@riszzav/relay-postgres@workspace:packages/relay-postgres"],
 
-    "@rishav-bhardwaz/relay-prisma": ["@rishav-bhardwaz/relay-prisma@workspace:packages/relay-prisma"],
+    "@riszzav/relay-prisma": ["@riszzav/relay-prisma@workspace:packages/relay-prisma"],
 
-    "@rishav-bhardwaz/relay-sqs": ["@rishav-bhardwaz/relay-sqs@workspace:packages/relay-sqs"],
+    "@riszzav/relay-sqs": ["@riszzav/relay-sqs@workspace:packages/relay-sqs"],
 
-    "@rishav-bhardwaz/relay-webhook": ["@rishav-bhardwaz/relay-webhook@workspace:packages/relay-webhook"],
+    "@riszzav/relay-webhook": ["@riszzav/relay-webhook@workspace:packages/relay-webhook"],
 
     "@smithy/core": ["@smithy/core@3.42.1", "", { "dependencies": { "@smithy/types": "^4.21.0", "tslib": "^2.6.2" } }, "sha512-j+w0qglaXu1XIrNyhKS/rPr4nMghZ0/xmiVMJnNiWMvAV8JYSLaht8xGMUPMM6FMjfb952H8kuGBvfhwm/t4FQ=="],
 

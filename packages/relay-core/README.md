@@ -1,4 +1,4 @@
-# @rishav-bhardwaz/relay-core
+# @riszzav/relay-core
 
 Transactional outbox and idempotent inbox: events, envelopes, the relay worker and consumers.
 

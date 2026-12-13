@@ -6,7 +6,7 @@ import {
   type OnApplicationBootstrap,
 } from "@nestjs/common";
 import { DiscoveryService, MetadataScanner, Reflector } from "@nestjs/core";
-import { Consumer, type EventDefinition, RelayWorker } from "@rishav-bhardwaz/relay-core";
+import { Consumer, type EventDefinition, RelayWorker } from "@riszzav/relay-core";
 import type { InboundSource, RelayModuleOptions } from "./options.js";
 import { RELAY_CONSUMER, RELAY_HANDLER, RELAY_OPTIONS, RELAY_WORKER } from "./tokens.js";
 

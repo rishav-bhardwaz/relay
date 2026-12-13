@@ -6,7 +6,7 @@ import {
   ReceiveMessageCommand,
   SQSClient,
 } from "@aws-sdk/client-sqs";
-import { defineEvent, type Envelope, uuidv7 } from "@rishav-bhardwaz/relay-core";
+import { defineEvent, type Envelope, uuidv7 } from "@riszzav/relay-core";
 import { z } from "zod";
 
 export const OrderPaid = defineEvent("order.paid", 1, z.object({ orderId: z.string() }), {

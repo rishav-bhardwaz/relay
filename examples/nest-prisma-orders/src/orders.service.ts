@@ -1,6 +1,6 @@
 import { Inject, Injectable } from "@nestjs/common";
-import { Outbox } from "@rishav-bhardwaz/relay-core";
-import { prismaSql } from "@rishav-bhardwaz/relay-prisma";
+import { Outbox } from "@riszzav/relay-core";
+import { prismaSql } from "@riszzav/relay-prisma";
 import { OrderPaid } from "./events.ts";
 import { PrismaService } from "./prisma.service.ts";
 

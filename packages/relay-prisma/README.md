@@ -1,4 +1,4 @@
-# @rishav-bhardwaz/relay-prisma
+# @riszzav/relay-prisma
 
 Prisma for relay: run the outbox and inbox inside Prisma transactions (Prisma 6 and 7).
 

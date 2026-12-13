@@ -1,9 +1,4 @@
-import {
-  type Envelope,
-  errorMessage,
-  type SendResult,
-  type Transport,
-} from "@rishav-bhardwaz/relay-core";
+import { type Envelope, errorMessage, type SendResult, type Transport } from "@riszzav/relay-core";
 import { BreakerRegistry, type CircuitBreakerOptions } from "./breaker.js";
 import { signatureHeaders } from "./signing.js";
 

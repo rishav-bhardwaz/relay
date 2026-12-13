@@ -1,4 +1,4 @@
-# @rishav-bhardwaz/relay-nestjs
+# @riszzav/relay-nestjs
 
 NestJS module for relay: injectable Outbox, @OnRelayEvent handlers, managed worker lifecycle, health.
 

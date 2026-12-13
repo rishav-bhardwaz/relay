@@ -1,4 +1,4 @@
-import type { Sql, Transactor } from "@rishav-bhardwaz/relay-core";
+import type { Sql, Transactor } from "@riszzav/relay-core";
 
 /**
  * The slice of a Prisma client relay uses. Structural, so it matches Prisma 6

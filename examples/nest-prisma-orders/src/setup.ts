@@ -1,6 +1,6 @@
 import { CreateQueueCommand } from "@aws-sdk/client-sqs";
-import { migrate } from "@rishav-bhardwaz/relay-postgres";
-import { prismaTransaction } from "@rishav-bhardwaz/relay-prisma";
+import { migrate } from "@riszzav/relay-postgres";
+import { prismaTransaction } from "@riszzav/relay-prisma";
 import { sqsClient } from "./app.module.ts";
 import { config } from "./config.ts";
 import type { PrismaService } from "./prisma.service.ts";

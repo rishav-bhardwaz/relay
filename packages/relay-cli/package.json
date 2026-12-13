@@ -1,5 +1,5 @@
 {
-  "name": "@rishav-bhardwaz/relay-cli",
+  "name": "@riszzav/relay-cli",
   "version": "1.0.0",
   "description": "The relay command line: migrate, print SQL, inspect lag, list and replay dead letters, purge.",
   "license": "MIT",
@@ -25,8 +25,8 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@rishav-bhardwaz/relay-core": "workspace:*",
-    "@rishav-bhardwaz/relay-postgres": "workspace:*",
+    "@riszzav/relay-core": "workspace:*",
+    "@riszzav/relay-postgres": "workspace:*",
     "pg": "^8.23.1"
   },
   "peerDependencies": {},

@@ -1,5 +1,5 @@
 {
-  "name": "@rishav-bhardwaz/relay-prisma",
+  "name": "@riszzav/relay-prisma",
   "version": "1.0.0",
   "description": "Prisma for relay: run the outbox and inbox inside Prisma transactions (Prisma 6 and 7).",
   "license": "MIT",
@@ -25,7 +25,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@rishav-bhardwaz/relay-core": "workspace:*"
+    "@riszzav/relay-core": "workspace:*"
   },
   "peerDependencies": {
     "@prisma/client": ">=6.0.0"
@@ -33,7 +33,7 @@
   "devDependencies": {
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "7.10.1",
-    "@rishav-bhardwaz/relay-postgres": "workspace:*",
+    "@riszzav/relay-postgres": "workspace:*",
     "@types/pg": "^8.23.1",
     "pg": "^8.23.1",
     "prisma": "7.10.1",

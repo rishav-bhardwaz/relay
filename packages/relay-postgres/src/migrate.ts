@@ -1,4 +1,4 @@
-import type { Transactor } from "@rishav-bhardwaz/relay-core";
+import type { Transactor } from "@riszzav/relay-core";
 import { MIGRATIONS, quoteSchema } from "./schema.js";
 
 export interface MigrateResult {

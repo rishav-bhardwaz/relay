@@ -1,5 +1,5 @@
 import { Inject, Injectable } from "@nestjs/common";
-import type { OutboxStats, RelayWorker } from "@rishav-bhardwaz/relay-core";
+import type { OutboxStats, RelayWorker } from "@riszzav/relay-core";
 import type { RelayModuleOptions } from "./options.js";
 import { RELAY_OPTIONS, RELAY_WORKER } from "./tokens.js";
 

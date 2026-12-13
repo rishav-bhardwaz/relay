@@ -1,5 +1,5 @@
 {
-  "name": "@rishav-bhardwaz/relay-postgres",
+  "name": "@riszzav/relay-postgres",
   "version": "1.0.0",
   "description": "Postgres outbox and inbox for relay: SKIP LOCKED claims, leases, LISTEN/NOTIFY wake-ups.",
   "license": "MIT",
@@ -25,7 +25,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@rishav-bhardwaz/relay-core": "workspace:*"
+    "@riszzav/relay-core": "workspace:*"
   },
   "peerDependencies": {
     "pg": ">=8.11"

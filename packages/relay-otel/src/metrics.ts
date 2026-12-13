@@ -1,12 +1,12 @@
 import { type Meter, metrics } from "@opentelemetry/api";
-import type { OutboxStats, OutboxStore, RelayObserver } from "@rishav-bhardwaz/relay-core";
+import type { OutboxStats, OutboxStore, RelayObserver } from "@riszzav/relay-core";
 
 /**
  * A RelayObserver that records OpenTelemetry metrics. Attribute sets stay
  * small and bounded (event type, consumer, outcome) - never ids or keys.
  */
 export function otelObserver(
-  meter: Meter = metrics.getMeter("@rishav-bhardwaz/relay-otel"),
+  meter: Meter = metrics.getMeter("@riszzav/relay-otel"),
 ): RelayObserver {
   const published = meter.createCounter("relay.messages.published", {
     description: "Messages written to the outbox",
@@ -71,7 +71,7 @@ export function otelObserver(
  */
 export function observeOutbox(
   store: OutboxStore,
-  meter: Meter = metrics.getMeter("@rishav-bhardwaz/relay-otel"),
+  meter: Meter = metrics.getMeter("@riszzav/relay-otel"),
   cacheMs = 10_000,
 ): void {
   let cached: { at: number; stats: Promise<OutboxStats | null> } | null = null;

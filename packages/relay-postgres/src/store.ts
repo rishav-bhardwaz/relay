@@ -8,7 +8,7 @@ import type {
   OutboxStats,
   OutboxStore,
   Sql,
-} from "@rishav-bhardwaz/relay-core";
+} from "@riszzav/relay-core";
 import { quoteSchema } from "./schema.js";
 
 interface OutboxRow {

@@ -10,7 +10,7 @@ import {
   errorMessage,
   type SendResult,
   type Transport,
-} from "@rishav-bhardwaz/relay-core";
+} from "@riszzav/relay-core";
 
 export interface SqsTransportOptions {
   client: SQSClient;

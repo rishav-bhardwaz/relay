@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { pgSql, pgTransaction } from "@rishav-bhardwaz/relay-postgres";
+import { pgSql, pgTransaction } from "@riszzav/relay-postgres";
 import pg from "pg";
 import { type Connect, run } from "./commands.js";
 
