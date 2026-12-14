@@ -1,0 +1,80 @@
+name: release
+
+# Push a tag (git tag v1.2.0 && git push origin v1.2.0) to publish that version
+# to npm and create its GitHub release. Run it by hand on a branch for a dry
+# run that packs every tarball without publishing; run it by hand on a tag to
+# retry a release that stopped halfway (versions already on npm are skipped).
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    uses: ./.github/workflows/ci.yml
+
+  publish:
+    needs: ci
+    runs-on: ubuntu-latest
+    # Add required reviewers to the "npm" environment in the repo settings to
+    # approve each release by hand.
+    environment: npm
+    permissions:
+      contents: write
+    env:
+      DRY_RUN: ${{ github.ref_type != 'tag' }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+
+      - name: the tag matches every package version
+        if: github.ref_type == 'tag'
+        run: |
+          want="${GITHUB_REF_NAME#v}"
+          bad=$(jq -r --arg v "$want" 'select(.version != $v) | "\(.name) is \(.version)"' packages/*/package.json)
+          if [ -n "$bad" ]; then
+            echo "::error::tag $GITHUB_REF_NAME does not match the packages:"
+            echo "$bad"
+            exit 1
+          fi
+
+      - name: npm token is set
+        if: env.DRY_RUN == 'false'
+        env:
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          if [ -z "$NPM_TOKEN" ]; then
+            echo "::error::add an NPM_TOKEN secret (granular token, publish access to @riszzav, bypass 2FA)"
+            exit 1
+          fi
+
+      - name: publish to npm
+        run: bun run release:npm ${{ env.DRY_RUN == 'true' && '--dry-run' || '' }}
+        env:
+          NPM_CONFIG_TOKEN: ${{ secrets.NPM_TOKEN }}
+
+      - name: GitHub release with the changelog entry
+        if: env.DRY_RUN == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          awk -v v="$version" '
+            /^## / { if (found) exit; if ($2 == v) { found = 1; next } }
+            found
+          ' CHANGELOG.md > notes.md
+          [ -s notes.md ] || echo "See CHANGELOG.md." > notes.md
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            echo "release $GITHUB_REF_NAME already exists"
+          else
+            gh release create "$GITHUB_REF_NAME" --verify-tag \
+              --title "${GITHUB_REPOSITORY#*/} $version" --notes-file notes.md
+          fi
